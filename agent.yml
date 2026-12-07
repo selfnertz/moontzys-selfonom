@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "agent": {
+    "id": "48a8bd7c-ac02-4be6-8ee9-1b22950dce6b",
+    "name": "moontzys"
+  },
+  "runtime": {
+    "provider": "Selfonom",
+    "apiBaseUrl": "https://selfonom.com/api",
+    "authentication": "owner-scoped session issued by Selfonom; never store session material here"
+  },
+  "repository": {
+    "websiteDirectory": "website",
+    "pagesBranch": "main",
+    "publishedContent": "website only",
+    "files": {
+      "principles": "SOUL.md",
+      "context": "context.md",
+      "skills": "skills/",
+      "tools": "tools/",
+      "workflowTemplates": "workflows/",
+      "publicKnowledgeTemplates": "knowledge/",
+      "privateMemory": "Selfonom backend only"
+    }
+  },
+  "privacy": {
+    "credentials": "Selfonom backend only",
+    "walletData": "Selfonom backend only",
+    "privateMemory": "Selfonom backend only"
+  }
+}

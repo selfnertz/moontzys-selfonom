@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "version": "99a296063bda8fa6",
+  "files": {
+    ".github/workflows/pages.yml": "7d370f524cf6ebf7af9546e0d9c1e1762477019460fe774e343424fd47b419fd",
+    "agent.yml": "7520e1390ff6e060242c94b12cc631bfc8182709e86fd89c5740a91e19fe215b",
+    "context.md": "a9efa5668505af48b8a3213c4b025a848bcd2e651818a0687fceb45a858efb0b",
+    "knowledge/README.md": "e3ff674062d8aa5f751553c02fab6c978e8246b41f502f76c1a053854902ef98",
+    "knowledge/research-note.template.md": "f8a339423f590b8f8dc603db1b4f9c230810acfc5310651f03cce6faabbb4e2e",
+    "memory/README.md": "9879ac28cecce77ddb46b0c761643d55ea2c1c8841d2e6ed510d3ccf9bc1feff",
+    "skills/market-research.md": "44b883a8efd85cbbf77bce07c3d2e03022e27f56c49e1fb54e5811454d035a9c",
+    "skills/risk-review.md": "a404aec6c2ef134c25d717303a14d5a0782c40c3ade7e9e1ec61075f8589b6d6",
+    "SOUL.md": "83289703b973859d523697a531ca472e9ddececab084d0143320723b719799fe",
+    "tools/README.md": "f852ba6f8d4efac36274d45dda0f312182d8ccd3944b7732e66c8d5cbab92244",
+    "tools/tools.yml": "4bb7d3b783f6b14a400e0d0a147ee38cbe9dff9e0e8cb82d90ea68c7cb52dfad",
+    "website/404.html": "113d606e6420204bfb2fa37694ab91b48df338445726972c0a315bbcce56dcdb",
+    "website/assets/index-9tR8bE65.js": "31afc0f25a3c28a9c71c1d1f85503bc10b1a983305aec554857816c7dfc828f2",
+    "website/assets/index-BwaTXol8.css": "769000d7018a601d48ba152f7d250171606866caf756e6b5a8234eea9b3c3fa9",
+    "website/favicon.svg": "dc57d87609348d0e9da549b61ab52790bf51ceb7634a79be8a5dc17ad064bc86",
+    "website/index.html": "dbe8222b8904a1716c67b773d195a7cdefcaf5a6a35585a551795875ec26d777",
+    "website/network-logos/base.svg": "8c74997fa3c27db5d389bccef958574628c128e697cee522a8d670d097c10e3b",
+    "website/network-logos/bnb.svg": "580aadd612ec360cab5be71241461e3bd25eaab5d61c4b26f495f46c0a35344b",
+    "website/network-logos/elysium-kinetiq.svg": "a81d0b20735712b7cc2b311dd5dc8afcc3342cdf9df6a702e094d3984bc23a99",
+    "website/robots.txt": "16ceb5ee3e0dc13aa9adf31a3ebbe45a1d965b8c2b9f72eaf84e5911e140ed95",
+    "website/selfonom-cat-mark.png": "55189c7bf6f590c6fa6ab7819b4b77f383771af5bbe4982f7833d2fbd68b0cbf",
+    "workflows/daily-review.yml": "b762b9968fdb0d746b2da34b35b6659da81077d002456f7f43a33f4307561dc6",
+    "workflows/README.md": "bafce4b712e42c174b863f65131b0f423ec1fb616b22c8c2be2eb45e47ef34a8"
+  }
+}

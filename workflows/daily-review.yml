@@ -1,0 +1,4 @@
+name: Daily portfolio review
+instruction: Review the current portfolio data, summarize material changes, and identify risks and missing information. Do not execute transactions.
+cadence: daily
+timeZone: UTC

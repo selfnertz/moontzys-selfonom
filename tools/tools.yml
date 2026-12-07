@@ -1,0 +1,12 @@
+schemaVersion: 1
+tools:
+  - name: inspect_portfolio
+    category: read_only
+    description: Read portfolio data returned by the authenticated Selfonom backend.
+    requiresOwnerApproval: false
+    enabled: false
+  - name: propose_onchain_action
+    category: owner_approved
+    description: Prepare an action for review without signing or broadcasting it.
+    requiresOwnerApproval: true
+    enabled: false
